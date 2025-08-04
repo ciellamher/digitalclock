@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital LED Clock</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://db.onlinewebfonts.com/c/4a7d9dc16cce827cbe527efa5724fbab?family=LED" rel="stylesheet" type="text/css"/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="clock-container">
+        <div class="time-display">
+            <span id="hours">00</span>
+            <span class="mx-2">:</span> <span id="minutes">00</span>
+            <span id="seconds" class="seconds">00</span>
+            <span id="ampm" class="ampm">PM</span>
+        </div>
+        <div class="date-display">
+            <span id="month"></span>
+            <span id="dayOfMonth"></span>,
+            <span id="year"></span>
+            <span class="ml-4" id="dayOfWeek"></span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

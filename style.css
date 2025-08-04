@@ -1,0 +1,99 @@
+/* Jimenez, Graciella Mhervie D. */
+/* 6IMODSIM CS301 */
+/* Activity 1 */
+
+/* This CSS file styles my digital clock model */
+
+/* Setting up some colors and sizes */
+:root {
+    --color-black: #000; /* Black for background */
+    --led-green: #0F0; /* Green for text */
+    --border-radius-lg: 1rem; /* How round corners are */
+}
+
+/* Making the page black and centering the clock */
+body {
+    background-color: var(--color-black); /* Set background color */
+    display: flex; /* Use flexbox */
+    justify-content: center; /* Center horizontally */
+    align-items: center; /* Center vertically */
+    min-height: 100vh; /* Full screen height */
+    margin: 0; /* No extra space around page */
+    font-family: 'LED', monospace; /* Use LED font */
+    color: var(--led-green); /* Text color */
+    overflow: hidden; /* Hide anything outside */
+    box-sizing: border-box; /* Standard sizing */
+}
+
+/* Styling the box holding the time and date */
+.clock-container {
+    display: flex; /* Use flexbox */
+    flex-direction: column; /* Stack items vertically */
+    align-items: center; /* Center items inside */
+    justify-content: center; /* Center items inside */
+    padding: 2.5rem; /* Space inside the box */
+    border-radius: var(--border-radius-lg); /* Rounded corners */
+}
+
+/* Styles for the big numbers (hours and minutes) */
+.time-display {
+    display: flex; /* Use flexbox */
+    align-items: flex-end; /* Align seconds/AMPM to bottom */
+    font-size: 8rem; /* Big font size */
+    font-weight: bold; /* Bold text */
+    line-height: 1; /* Tight line spacing */
+    text-shadow: 0 0 15px var(--led-green); /* Green glow */
+    transition: font-size 0.3s ease; /* Smooth size change */
+}
+
+/* Styles for the smaller seconds and AM/PM */
+.time-display .seconds,
+.time-display .ampm {
+    font-size: 2.8rem; /* Smaller font */
+    margin-left: 1.2rem; /* Space from main time */
+    margin-bottom: 0.8rem; /* Adjust vertical position */
+    transition: font-size 0.3s ease; /* Smooth size change */
+}
+
+/* Styles for the date and day of the week */
+.date-display {
+    font-size: 2rem; /* Font size for date */
+    margin-top: 1.5rem; /* Space below time */
+    text-shadow: 0 0 8px var(--led-green); /* Green glow */
+    transition: font-size 0.3s ease; /* Smooth size change */
+    text-align: center; /* Center the text */
+}
+
+/* For tablets */
+@media (max-width: 768px) {
+    .time-display {
+        font-size: 6rem; /* Smaller time font */
+    }
+    .time-display .seconds,
+    .time-display .ampm {
+        font-size: 2.2rem; /* Smaller seconds/AMPM font */
+    }
+    .date-display {
+        font-size: 1.5rem; /* Smaller date font */
+    }
+}
+
+/* For phones */
+@media (max-width: 480px) {
+    .time-display {
+        font-size: 4rem; /* Even smaller time font */
+    }
+    .time-display .seconds,
+    .time-display .ampm {
+        font-size: 1.6rem; /* Even smaller seconds/AMPM font */
+        margin-left: 0.8rem; /* Less space */
+        margin-bottom: 0.4rem; /* Less vertical space */
+    }
+    .date-display {
+        font-size: 1.1rem; /* Even smaller date font */
+        margin-top: 1rem; /* Less space */
+    }
+    .clock-container {
+        padding: 1.5rem; /* Less padding */
+    }
+}
